@@ -5,7 +5,7 @@ from aiogram.filters import Command
 import asyncio
 
 # ضع التوكن الخاص ببوت تلغرام هنا أو في متغيرات البيئة
-BOT_TOKEN = "BotFather1"
+BOT_TOKEN = "BotFather"
 # سجل في موقع ocr.space واحصل على مفتاح مجاني وضعه هنا
 OCR_API_KEY = "ocr.space"
 
